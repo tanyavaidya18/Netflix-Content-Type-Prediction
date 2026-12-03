@@ -1,0 +1,607 @@
+{
+  "created_at": "2026-11-26T10:40:28",
+  "sklearn_version": "1.9.1",
+  "random_state": 42,
+  "test_size": 0.2,
+  "cv_folds": 5,
+  "n_train": 7032,
+  "n_test": 1758,
+  "class_names": [
+    "Movie",
+    "TV Show"
+  ],
+  "positive_class": "TV Show",
+  "feature_columns_used": [
+    "title",
+    "director",
+    "country",
+    "date_added",
+    "release_year",
+    "rating",
+    "duration",
+    "listed_in"
+  ],
+  "dataset": {
+    "rows_raw": 8790,
+    "rows_clean": 8790,
+    "columns": [
+      "show_id",
+      "type",
+      "title",
+      "director",
+      "country",
+      "date_added",
+      "release_year",
+      "rating",
+      "duration",
+      "listed_in"
+    ],
+    "n_columns": 10,
+    "class_counts": {
+      "Movie": 6126,
+      "TV Show": 2664
+    },
+    "year_min": 1925,
+    "year_max": 2021,
+    "n_countries": 85,
+    "n_genres": 32,
+    "missing_report": [
+      {
+        "column": "show_id",
+        "literal_missing": 0,
+        "placeholder_missing": 0,
+        "total_missing": 0,
+        "percent_missing": 0.0
+      },
+      {
+        "column": "type",
+        "literal_missing": 0,
+        "placeholder_missing": 0,
+        "total_missing": 0,
+        "percent_missing": 0.0
+      },
+      {
+        "column": "title",
+        "literal_missing": 0,
+        "placeholder_missing": 1,
+        "total_missing": 1,
+        "percent_missing": 0.01
+      },
+      {
+        "column": "director",
+        "literal_missing": 0,
+        "placeholder_missing": 2588,
+        "total_missing": 2588,
+        "percent_missing": 29.44
+      },
+      {
+        "column": "country",
+        "literal_missing": 0,
+        "placeholder_missing": 287,
+        "total_missing": 287,
+        "percent_missing": 3.27
+      },
+      {
+        "column": "date_added",
+        "literal_missing": 0,
+        "placeholder_missing": 0,
+        "total_missing": 0,
+        "percent_missing": 0.0
+      },
+      {
+        "column": "release_year",
+        "literal_missing": 0,
+        "placeholder_missing": 0,
+        "total_missing": 0,
+        "percent_missing": 0.0
+      },
+      {
+        "column": "rating",
+        "literal_missing": 0,
+        "placeholder_missing": 0,
+        "total_missing": 0,
+        "percent_missing": 0.0
+      },
+      {
+        "column": "duration",
+        "literal_missing": 0,
+        "placeholder_missing": 0,
+        "total_missing": 0,
+        "percent_missing": 0.0
+      },
+      {
+        "column": "listed_in",
+        "literal_missing": 0,
+        "placeholder_missing": 0,
+        "total_missing": 0,
+        "percent_missing": 0.0
+      }
+    ]
+  },
+  "ui_options": {
+    "ratings": [
+      "TV-MA",
+      "TV-14",
+      "TV-PG",
+      "R",
+      "PG-13",
+      "TV-Y7",
+      "TV-Y",
+      "PG",
+      "TV-G",
+      "NR",
+      "G",
+      "TV-Y7-FV",
+      "NC-17",
+      "UR"
+    ],
+    "countries": [
+      "United States",
+      "India",
+      "United Kingdom",
+      "Pakistan",
+      "Canada",
+      "Japan",
+      "South Korea",
+      "France",
+      "Spain",
+      "Mexico",
+      "Egypt",
+      "Australia",
+      "Turkey",
+      "Nigeria",
+      "Germany",
+      "China",
+      "Brazil",
+      "Taiwan",
+      "Indonesia",
+      "Philippines",
+      "Hong Kong",
+      "Argentina",
+      "Italy",
+      "Thailand",
+      "South Africa",
+      "Colombia",
+      "Poland",
+      "Denmark",
+      "Netherlands",
+      "Ireland",
+      "Singapore",
+      "Lebanon",
+      "Malaysia",
+      "Chile",
+      "Israel",
+      "United Arab Emirates",
+      "Norway",
+      "Sweden",
+      "Russia",
+      "Belgium",
+      "New Zealand",
+      "Saudi Arabia",
+      "Romania",
+      "Austria",
+      "Uruguay",
+      "Switzerland",
+      "Kuwait",
+      "Vietnam",
+      "Czech Republic",
+      "Iceland",
+      "Peru",
+      "Finland",
+      "Bulgaria",
+      "Hungary",
+      "Kenya",
+      "Portugal",
+      "Ghana",
+      "Bangladesh",
+      "Serbia",
+      "Syria"
+    ],
+    "genres": [
+      "International",
+      "Dramas",
+      "Comedies",
+      "Action & Adventure",
+      "Romantic",
+      "Documentaries",
+      "Independent",
+      "Children & Family",
+      "Thrillers",
+      "Crime",
+      "Kids",
+      "Horror",
+      "Docuseries",
+      "Music & Musicals",
+      "Stand-Up Comedy",
+      "Sci-Fi & Fantasy",
+      "Reality",
+      "British",
+      "Sports",
+      "Anime",
+      "Spanish-Language",
+      "Korean",
+      "Classic",
+      "LGBTQ",
+      "Mysteries",
+      "Science & Nature",
+      "Anime Features",
+      "Cult",
+      "Teen",
+      "Faith & Spirituality",
+      "Stand-Up Comedy & Talk",
+      "Classic & Cult"
+    ],
+    "year_min": 1925,
+    "year_max": 2021
+  },
+  "models": {
+    "Logistic Regression": {
+      "accuracy": 0.9835039817974972,
+      "precision": 0.9684014869888475,
+      "recall": 0.9774859287054409,
+      "f1": 0.972922502334267,
+      "f1_macro": 0.9805307808194852,
+      "confusion_matrix": [
+        [
+          1208,
+          17
+        ],
+        [
+          12,
+          521
+        ]
+      ],
+      "classification_report": {
+        "Movie": {
+          "precision": 0.9901639344262295,
+          "recall": 0.9861224489795918,
+          "f1-score": 0.9881390593047035,
+          "support": 1225.0
+        },
+        "TV Show": {
+          "precision": 0.9684014869888475,
+          "recall": 0.9774859287054409,
+          "f1-score": 0.972922502334267,
+          "support": 533.0
+        },
+        "accuracy": 0.9835039817974972,
+        "macro avg": {
+          "precision": 0.9792827107075386,
+          "recall": 0.9818041888425164,
+          "f1-score": 0.9805307808194852,
+          "support": 1758.0
+        },
+        "weighted avg": {
+          "precision": 0.9835658772680245,
+          "recall": 0.9835039817974972,
+          "f1-score": 0.9835256208148044,
+          "support": 1758.0
+        }
+      },
+      "cv_f1_mean": 0.9757618517601117,
+      "cv_f1_std": 0.003882656494442671,
+      "train_seconds": 1.5
+    },
+    "Decision Tree": {
+      "accuracy": 0.9869169510807736,
+      "precision": 0.9793233082706767,
+      "recall": 0.9774859287054409,
+      "f1": 0.9784037558685446,
+      "f1_macro": 0.984509915469972,
+      "confusion_matrix": [
+        [
+          1214,
+          11
+        ],
+        [
+          12,
+          521
+        ]
+      ],
+      "classification_report": {
+        "Movie": {
+          "precision": 0.9902120717781403,
+          "recall": 0.9910204081632653,
+          "f1-score": 0.9906160750713995,
+          "support": 1225.0
+        },
+        "TV Show": {
+          "precision": 0.9793233082706767,
+          "recall": 0.9774859287054409,
+          "f1-score": 0.9784037558685446,
+          "support": 533.0
+        },
+        "accuracy": 0.9869169510807736,
+        "macro avg": {
+          "precision": 0.9847676900244084,
+          "recall": 0.9842531684343532,
+          "f1-score": 0.984509915469972,
+          "support": 1758.0
+        },
+        "weighted avg": {
+          "precision": 0.9869107572448763,
+          "recall": 0.9869169510807736,
+          "f1-score": 0.9869134777249139,
+          "support": 1758.0
+        }
+      },
+      "cv_f1_mean": 0.9759727071500437,
+      "cv_f1_std": 0.003856355858270568,
+      "train_seconds": 1.6
+    },
+    "Random Forest": {
+      "accuracy": 0.9869169510807736,
+      "precision": 0.9775280898876404,
+      "recall": 0.9793621013133208,
+      "f1": 0.9784442361761949,
+      "f1_macro": 0.9845263238863824,
+      "confusion_matrix": [
+        [
+          1213,
+          12
+        ],
+        [
+          11,
+          522
+        ]
+      ],
+      "classification_report": {
+        "Movie": {
+          "precision": 0.9910130718954249,
+          "recall": 0.990204081632653,
+          "f1-score": 0.99060841159657,
+          "support": 1225.0
+        },
+        "TV Show": {
+          "precision": 0.9775280898876404,
+          "recall": 0.9793621013133208,
+          "f1-score": 0.9784442361761949,
+          "support": 533.0
+        },
+        "accuracy": 0.9869169510807736,
+        "macro avg": {
+          "precision": 0.9842705808915326,
+          "recall": 0.9847830914729869,
+          "f1-score": 0.9845263238863824,
+          "support": 1758.0
+        },
+        "weighted avg": {
+          "precision": 0.9869246217190033,
+          "recall": 0.9869169510807736,
+          "f1-score": 0.9869204107438625,
+          "support": 1758.0
+        }
+      },
+      "cv_f1_mean": 0.9768739358786865,
+      "cv_f1_std": 0.0036976169951056567,
+      "train_seconds": 5.9
+    },
+    "Gradient Boosting": {
+      "accuracy": 0.9869169510807736,
+      "precision": 0.9793233082706767,
+      "recall": 0.9774859287054409,
+      "f1": 0.9784037558685446,
+      "f1_macro": 0.984509915469972,
+      "confusion_matrix": [
+        [
+          1214,
+          11
+        ],
+        [
+          12,
+          521
+        ]
+      ],
+      "classification_report": {
+        "Movie": {
+          "precision": 0.9902120717781403,
+          "recall": 0.9910204081632653,
+          "f1-score": 0.9906160750713995,
+          "support": 1225.0
+        },
+        "TV Show": {
+          "precision": 0.9793233082706767,
+          "recall": 0.9774859287054409,
+          "f1-score": 0.9784037558685446,
+          "support": 533.0
+        },
+        "accuracy": 0.9869169510807736,
+        "macro avg": {
+          "precision": 0.9847676900244084,
+          "recall": 0.9842531684343532,
+          "f1-score": 0.984509915469972,
+          "support": 1758.0
+        },
+        "weighted avg": {
+          "precision": 0.9869107572448763,
+          "recall": 0.9869169510807736,
+          "f1-score": 0.9869134777249139,
+          "support": 1758.0
+        }
+      },
+      "cv_f1_mean": 0.9792845175512916,
+      "cv_f1_std": 0.00242143846893133,
+      "train_seconds": 8.2
+    }
+  },
+  "best_model": "Gradient Boosting",
+  "selection_metric": "Highest mean 5-fold cross-validated F1-score of the 'TV Show' class on the training split (the test set is not used for selection).",
+  "top_features": [
+    {
+      "feature": "has_director",
+      "score": 0.5870564341493122,
+      "kind": "importance"
+    },
+    {
+      "feature": "n_directors",
+      "score": 0.23797290585892905,
+      "kind": "importance"
+    },
+    {
+      "feature": "genre: Docuseries",
+      "score": 0.03653548650145571,
+      "kind": "importance"
+    },
+    {
+      "feature": "genre: Documentaries",
+      "score": 0.027284241146133963,
+      "kind": "importance"
+    },
+    {
+      "feature": "genre: Crime",
+      "score": 0.025676433163721427,
+      "kind": "importance"
+    },
+    {
+      "feature": "genre: Children & Family",
+      "score": 0.016642318175407473,
+      "kind": "importance"
+    },
+    {
+      "feature": "genre: Stand-Up Comedy",
+      "score": 0.013764188290732273,
+      "kind": "importance"
+    },
+    {
+      "feature": "genre: Kids",
+      "score": 0.013258939834129692,
+      "kind": "importance"
+    },
+    {
+      "feature": "n_genres",
+      "score": 0.008050050096038763,
+      "kind": "importance"
+    },
+    {
+      "feature": "genre: Stand-Up Comedy & Talk",
+      "score": 0.005751721984257223,
+      "kind": "importance"
+    },
+    {
+      "feature": "genre: British",
+      "score": 0.005474584701647485,
+      "kind": "importance"
+    },
+    {
+      "feature": "genre: Mysteries",
+      "score": 0.0027992994154841014,
+      "kind": "importance"
+    },
+    {
+      "feature": "genre: Korean",
+      "score": 0.0027387884280422542,
+      "kind": "importance"
+    },
+    {
+      "feature": "genre: Reality",
+      "score": 0.0020351444303693934,
+      "kind": "importance"
+    },
+    {
+      "feature": "release_year",
+      "score": 0.00195054332955128,
+      "kind": "importance"
+    }
+  ],
+  "ablation": {
+    "primary": {
+      "label": "Production model (no duration, type words removed from genres)",
+      "models": {
+        "Logistic Regression": {
+          "accuracy": 0.9835039817974972,
+          "precision": 0.9684014869888475,
+          "recall": 0.9774859287054409,
+          "f1": 0.972922502334267,
+          "f1_macro": 0.9805307808194852
+        },
+        "Decision Tree": {
+          "accuracy": 0.9869169510807736,
+          "precision": 0.9793233082706767,
+          "recall": 0.9774859287054409,
+          "f1": 0.9784037558685446,
+          "f1_macro": 0.984509915469972
+        },
+        "Random Forest": {
+          "accuracy": 0.9869169510807736,
+          "precision": 0.9775280898876404,
+          "recall": 0.9793621013133208,
+          "f1": 0.9784442361761949,
+          "f1_macro": 0.9845263238863824
+        },
+        "Gradient Boosting": {
+          "accuracy": 0.9869169510807736,
+          "precision": 0.9793233082706767,
+          "recall": 0.9774859287054409,
+          "f1": 0.9784037558685446,
+          "f1_macro": 0.984509915469972
+        }
+      }
+    },
+    "no_genre": {
+      "label": "Without genre information",
+      "models": {
+        "Logistic Regression": {
+          "accuracy": 0.9493742889647326,
+          "precision": 0.93359375,
+          "recall": 0.8968105065666041,
+          "f1": 0.9148325358851674,
+          "f1_macro": 0.9394073646645587
+        },
+        "Decision Tree": {
+          "accuracy": 0.931740614334471,
+          "precision": 0.872072072072072,
+          "recall": 0.9080675422138836,
+          "f1": 0.8897058823529411,
+          "f1_macro": 0.9201412443066188
+        },
+        "Random Forest": {
+          "accuracy": 0.9482366325369739,
+          "precision": 0.925,
+          "recall": 0.9024390243902439,
+          "f1": 0.9135802469135802,
+          "f1_macro": 0.9383167170418489
+        },
+        "Gradient Boosting": {
+          "accuracy": 0.9493742889647326,
+          "precision": 0.9319066147859922,
+          "recall": 0.8986866791744841,
+          "f1": 0.9149952244508118,
+          "f1_macro": 0.9394741209333848
+        }
+      }
+    },
+    "with_duration": {
+      "label": "LEAKAGE DEMO: primary features + duration",
+      "models": {
+        "Logistic Regression": {
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "f1_macro": 1.0
+        },
+        "Decision Tree": {
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "f1_macro": 1.0
+        },
+        "Random Forest": {
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "f1_macro": 1.0
+        },
+        "Gradient Boosting": {
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "f1_macro": 1.0
+        }
+      }
+    }
+  }
+}
